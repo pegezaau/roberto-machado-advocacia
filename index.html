@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Roberto Machado | Previdenciário e Trabalhista em Porto Velho/RO</title>
+<meta name="description" content="Dr. Roberto de Oliveira Machado, advogado em Porto Velho/RO. Previdenciário: aposentadorias, BPC/LOAS, revisões e prova de vida. Trabalhista: FGTS e verbas rescisórias. Fale direto no WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>
+:root{--ink:#191919;--ink-d:#0f0e0e;--ink-m:#2e2c2a;--gold:#b08d4a;--gold-l:#d8bc7e;--ivory:#faf6ef;--cream:#f3ebdc;--mut:#6e675d;--line:#e7dcc9}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;color:var(--ink);background:var(--ivory);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.12;color:var(--ink)}
+h1 em,h2 em{font-style:italic;font-weight:500;color:var(--gold)}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:800;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;font-weight:700;font-size:16px;padding:16px 28px;border-radius:999px;border:0;cursor:pointer;transition:.25s}
+.btn:hover{background:var(--ink-m);transform:translateY(-2px)}
+.btn.gold{background:var(--gold);color:#1d1712}
+.btn.gold:hover{background:var(--gold-l)}
+.btn .wa-ic{width:20px;height:20px;flex:none}
+.micro{font-size:13px;color:var(--mut);margin-top:12px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.pill{font-size:13px;font-weight:700;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 16px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:var(--ink);border-bottom:1px solid rgba(216,188,126,.35)}
+.hd{display:flex;align-items:center;justify-content:space-between;padding:12px 24px;gap:16px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{height:52px;width:auto;border-radius:8px}
+.brand b{font-family:'Fraunces',serif;font-size:19px;color:#faf6ef;display:block;line-height:1.1}
+.brand span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-l);font-weight:700}
+.menu-btn{display:none;background:none;border:1px solid rgba(216,188,126,.5);color:var(--ivory);border-radius:10px;padding:9px 12px;font-size:15px;cursor:pointer}
+nav{display:flex;gap:26px;font-weight:600;font-size:14px;color:#e9e2d2}
+nav a:hover{color:var(--gold-l)}
+.hd .btn{padding:12px 22px;font-size:14px}
+/* hero */
+.hero{padding:72px 0 64px;background:linear-gradient(180deg,#f3ebdc 0%,var(--ivory) 100%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(38px,4.6vw,58px);margin:18px 0 10px}
+.hero .sub{font-size:20px;font-weight:800;color:var(--ink);line-height:1.35}
+.hero p.lead{font-size:17px;color:var(--mut);margin-top:14px;max-width:560px}
+.hero .cta-row{margin-top:30px}
+.brand-tile{background:var(--ink);border:1px solid rgba(216,188,126,.4);border-radius:24px;padding:30px 28px;box-shadow:0 24px 60px rgba(25,25,25,.22)}
+.brand-tile img{width:100%;border-radius:12px}
+.brand-tile .tag{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-l);font-weight:800;margin-top:20px}
+.brand-tile p{font-size:15px;color:#c8c0b4;margin-top:10px}
+.brand-tile .who{margin-top:18px;padding-top:16px;border-top:1px solid rgba(216,188,126,.3);font-size:14px;color:#c8c0b4}
+.brand-tile .who b{color:#faf6ef}
+/* sections */
+section{padding:76px 0}
+.sec-head{max-width:680px;margin-bottom:44px}
+.sec-head h2{font-size:clamp(30px,3.4vw,42px);margin-top:12px}
+.sec-head p{color:var(--mut);margin-top:12px;font-size:17px}
+/* dor */
+.dor{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--ivory);border:1px solid var(--line);border-radius:20px;padding:28px}
+.card .n{font-family:'Fraunces',serif;font-size:15px;color:var(--gold);font-weight:700}
+.card h3{font-size:21px;margin:10px 0 8px}
+.card p{font-size:15px;color:var(--mut)}
+/* areas */
+.areas{background:var(--ink);color:#e9e2d2}
+.areas h2{color:#fff}
+.areas h2 em{color:var(--gold-l)}
+.areas .sec-head p{color:#b9b2a8}
+.area-row{display:grid;grid-template-columns:64px 1fr;gap:24px;padding:34px 0;border-top:1px solid rgba(216,188,126,.28)}
+.area-row:last-child{border-bottom:1px solid rgba(216,188,126,.28)}
+.area-row .num{font-family:'Fraunces',serif;font-size:44px;color:var(--gold-l);line-height:1}
+.area-row h3{color:#fff;font-size:26px;margin-bottom:8px}
+.area-row p{color:#c8c0b4;max-width:640px;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+.chip{font-size:13px;font-weight:700;color:#f2ead6;border:1px solid rgba(216,188,126,.5);border-radius:999px;padding:8px 14px}
+/* sobre */
+.sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.arch{border-radius:999px 999px 24px 24px;overflow:hidden;border:6px solid #fff;box-shadow:0 24px 60px rgba(25,25,25,.16);max-width:440px;margin:0 auto}
+.arch img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
+.sobre h2{font-size:clamp(30px,3.4vw,42px);margin:12px 0 16px}
+.sobre p{color:var(--mut);font-size:16px;margin-bottom:14px}
+.sobre p b{color:var(--ink)}
+.info-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin-top:22px}
+.info-card div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.info-card div:last-child{border-bottom:0}
+.info-card b{color:var(--ink)}
+.info-card span{text-align:right;color:var(--mut)}
+/* diferenciais */
+.diff{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.diff-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.diff-item{padding:26px 22px;border:1px solid var(--line);border-radius:20px;background:var(--ivory)}
+.diff-item .ic{width:46px;height:46px;border-radius:12px;background:var(--ink);color:var(--gold-l);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.diff-item .ic svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.diff-item h3{font-size:19px;margin-bottom:8px}
+.diff-item p{font-size:14px;color:var(--mut)}
+/* passos */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:st}
+.step{position:relative;padding-top:56px}
+.step::before{counter-increment:st;content:"0" counter(st);position:absolute;top:0;left:0;font-family:'Fraunces',serif;font-size:40px;color:var(--gold);font-weight:600}
+.step h3{font-size:19px;margin-bottom:8px}
+.step p{font-size:15px;color:var(--mut)}
+/* faq */
+.faq{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.faq-list{max-width:780px}
+.faq-item{border:1px solid var(--line);border-radius:16px;background:var(--ivory);margin-bottom:12px;overflow:hidden}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;background:none;border:0;cursor:pointer;padding:20px 22px;font:inherit;font-size:17px;font-weight:700;color:var(--ink);text-align:left}
+.faq-q .plus{font-family:'Fraunces',serif;font-size:26px;color:var(--gold);line-height:1;flex:none;transition:.25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 22px 20px;font-size:15px;color:var(--mut)}
+/* contato */
+.contato{background:var(--ink);color:#e9e2d2}
+.contato h2{color:#fff}
+.contato h2 em{color:var(--gold-l)}
+.contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.c-item{padding:18px 0;border-bottom:1px solid rgba(216,188,126,.25)}
+.c-item b{display:block;color:var(--gold-l);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
+.c-item span{font-size:17px;color:#f2ead6}
+.c-item a{color:#f2ead6}
+.c-item a:hover{color:var(--gold-l)}
+form{background:#fff;border-radius:22px;padding:30px;color:var(--ink)}
+form h3{font-size:22px;margin-bottom:6px}
+form p{font-size:14px;color:var(--mut);margin-bottom:20px}
+label{display:block;font-size:13px;font-weight:700;color:var(--ink);margin:14px 0 6px}
+input,select,textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:13px 14px;font:inherit;font-size:15px;background:var(--ivory);color:var(--ink)}
+textarea{min-height:96px;resize:vertical}
+form .btn{width:100%;justify-content:center;margin-top:20px}
+/* cta final */
+.cta-final{text-align:center;padding:84px 0}
+.cta-final h2{font-size:clamp(32px,3.8vw,46px);max-width:720px;margin:14px auto 12px}
+.cta-final p{color:var(--mut);max-width:560px;margin:0 auto 28px;font-size:17px}
+/* footer */
+footer{background:var(--ink-d);color:#9d968c;padding:44px 0 28px;font-size:14px}
+.ft-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer b{color:#f2ead6;font-family:'Fraunces',serif;font-size:18px}
+.foot-brand img{height:64px;width:auto;border-radius:8px;margin-bottom:12px}
+.ft-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:20px;text-align:center;font-size:13px}
+/* wa float */
+.wa-float{position:fixed;right:20px;bottom:20px;width:60px;height:60px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.28);z-index:60}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+.wa-ic{width:20px;height:20px;flex:none}
+@media(max-width:900px){
+nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--ink);flex-direction:column;padding:18px 24px;gap:16px;border-bottom:1px solid rgba(216,188,126,.35)}
+nav.open{display:flex}
+.menu-btn{display:block}
+.hero-grid,.sobre-grid,.contato-grid{grid-template-columns:1fr;gap:40px}
+.cards,.diff-grid,.steps{grid-template-columns:1fr 1fr}
+section{padding:56px 0}
+.hero{padding:52px 0 48px}
+}
+@media(max-width:560px){
+.cards,.diff-grid,.steps{grid-template-columns:1fr}
+.hd .btn{display:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#topo" aria-label="Oliveira Machado Advocacia">
+      <img src="logo-roberto.svg" alt="Logotipo Oliveira Machado Advocacia">
+      <span><b>Roberto Machado</b><span>Advocacia &middot; Porto Velho/RO</span></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">Menu</button>
+    <nav id="mainNav">
+      <a href="#dor">Quando procurar</a>
+      <a href="#areas">Áreas</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn gold" href="https://wa.me/5569992527088?text=Ol%C3%A1%2C%20Dr.%20Roberto%2C%20tudo%20bem%3F%20Quero%20falar%20sobre%20meu%20caso." target="_blank" rel="noopener"><svg class="wa-ic" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg><span>Falar no WhatsApp</span></a>
+  </div>
+</header>
+
+<main id="topo">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Direito Previdenciário e Trabalhista em Porto Velho/RO</span>
+      <h1>Seu direito no INSS, com <em>clareza</em> e estratégia.</h1>
+      <p class="sub">Advocacia previdenciária e trabalhista em Porto Velho/RO, com atendimento direto do advogado.</p>
+      <p class="lead">O Dr. Roberto de Oliveira Machado é advogado em Porto Velho/RO, com atuação dedicada em Direito Previdenciário e Trabalhista. Atende em Porto Velho e em toda Rondônia, com informação clara e estratégia, do primeiro contato à resolução do caso.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://wa.me/5569992527088?text=Ol%C3%A1%2C%20Dr.%20Roberto%2C%20tudo%20bem%3F%20Quero%20falar%20sobre%20meu%20caso." target="_blank" rel="noopener"><svg class="wa-ic" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg><span>Chamar no WhatsApp</span></a>
+        <p class="micro">Resposta direta do advogado. Sem custo para conversar.</p>
+      </div>
+      <div class="pills">
+        <span class="pill">Atendimento presencial e online</span>
+        <span class="pill">Resposta direta do advogado</span>
+        <span class="pill">Informação previdenciária para todos</span>
+      </div>
+    </div>
+    <div class="brand-tile">
+      <img src="logo-roberto.svg" alt="Oliveira Machado Advocacia, logotipo oficial">
+      <div class="tag">OAB/RO 12.798</div>
+      <p>Advocacia previdenciária e trabalhista em Porto Velho/RO, com informação clara para quem depende do INSS.</p>
+      <div class="who"><b>Dr. Roberto de Oliveira Machado</b><br>Advocacia solo em Direito Previdenciário e Trabalhista.</div>
+    </div>
+  </div>
+</section>
+
+<section class="dor" id="dor">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Quando procurar um advogado</span>
+      <h2>Quando o INSS nega, <em>esperar custa caro.</em></h2>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <span class="n">01</span>
+        <h3>Benefício negado pelo INSS</h3>
+        <p>Aposentadoria, auxílio ou BPC negado trava a vida de quem precisa do benefício. Sem orientação, o pedido fica parado e o direito se perde no caminho.</p>
+      </div>
+      <div class="card">
+        <span class="n">02</span>
+        <h3>Prova de vida e cadastro travados</h3>
+        <p>Prova de vida pendente e cadastro desatualizado podem suspender o pagamento. Sem saber o que fazer, o beneficiário fica sem o dinheiro que precisa.</p>
+      </div>
+      <div class="card">
+        <span class="n">03</span>
+        <h3>FGTS e verbas a receber</h3>
+        <p>Demissão sem acerto, FGTS incompleto e vínculo não reconhecido deixam dinheiro para trás. Com a condução certa, você recebe o que é seu por direito.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="areas">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Áreas de atuação</span>
+      <h2>Como o Dr. Roberto pode <em>ajudar você.</em></h2>
+      <p>Direito Previdenciário e Trabalhista com atendimento direto e acompanhamento de perto em cada etapa.</p>
+    </div>
+    <div class="area-row">
+      <span class="num">01</span>
+      <div>
+        <h3>Direito Previdenciário</h3>
+        <p>Aposentadorias, BPC/LOAS, auxílios, revisões e prova de vida, com análise do seu CNIS e orientação clara em cada etapa.</p>
+        <div class="chips">
+          <span class="chip">Aposentadorias</span>
+          <span class="chip">BPC/LOAS</span>
+          <span class="chip">Auxílios</span>
+          <span class="chip">Revisões</span>
+          <span class="chip">Prova de vida</span>
+          <span class="chip">CNIS</span>
+        </div>
+      </div>
+    </div>
+    <div class="area-row">
+      <span class="num">02</span>
+      <div>
+        <h3>Direito Trabalhista</h3>
+        <p>Verbas rescisórias, FGTS, reconhecimento de vínculo e direitos do trabalhador, com atendimento direto e acompanhamento de perto.</p>
+        <div class="chips">
+          <span class="chip">Verbas rescisórias</span>
+          <span class="chip">FGTS</span>
+          <span class="chip">Reconhecimento de vínculo</span>
+          <span class="chip">Direitos do trabalhador</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sobre" id="sobre">
+  <div class="wrap sobre-grid">
+    <div class="arch"><img src="foto-roberto.svg" alt="Dr. Roberto de Oliveira Machado, advogado em Porto Velho/RO"></div>
+    <div>
+      <span class="eyebrow">Sobre o advogado</span>
+      <h2>Um advogado que <em>explica</em> antes de agir.</h2>
+      <p>O <b>Dr. Roberto de Oliveira Machado</b> é advogado em Porto Velho/RO, com atuação dedicada em Direito Previdenciário e Trabalhista. Além do atendimento aos clientes, produz conteúdo direto sobre os direitos de quem depende do INSS, com a convicção de que informação previdenciária é um direito de todos.</p>
+      <p>Quem conversa com você é o próprio advogado, do primeiro contato ao fim do caso. Sem intermediários, sem respostas prontas: cada caso é ouvido, entendido e acompanhado de perto.</p>
+      <div class="info-card">
+        <div><b>WhatsApp</b><span><a href="https://wa.me/5569992527088" target="_blank" rel="noopener">(69) 99252-7088</a></span></div>
+        <div><b>Instagram</b><span>@roberto.advprev</span></div>
+        <div><b>Local</b><span>Porto Velho/RO</span></div>
+        <div><b>Atendimento</b><span>Presencial e online</span></div>
+        <div><b>OAB</b><span>OAB/RO 12.798</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="diff">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Por que escolher o Dr. Roberto</span>
+      <h2>Atendimento <em>direto,</em> do início ao fim.</h2>
+    </div>
+    <div class="diff-grid">
+      <div class="diff-item">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <h3>Atendimento direto do advogado</h3>
+        <p>Quem conversa com você é o próprio Dr. Roberto, do primeiro contato à audiência.</p>
+      </div>
+      <div class="diff-item">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <h3>Linguagem clara, sem juridiquês</h3>
+        <p>Você entende o que está acontecendo no seu caso, sem juridiquês e sem surpresa.</p>
+      </div>
+      <div class="diff-item">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4M8 22h8"/></svg></div>
+        <h3>Informação previdenciária para todos</h3>
+        <p>Quem explica o tema com clareza conhece o assunto a fundo e defende você melhor.</p>
+      </div>
+      <div class="diff-item">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2"/></svg></div>
+        <h3>Estratégia em cada caso</h3>
+        <p>Cada história é diferente. A estratégia é pensada para o seu caso, não copiada de outro.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Do primeiro contato à <em>resolução,</em> em 4 passos.</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>Chame no WhatsApp</h3>
+        <p>Conte o seu caso em poucas palavras, direto no WhatsApp do advogado.</p>
+      </div>
+      <div class="step">
+        <h3>Conversa inicial</h3>
+        <p>Entenda os seus direitos e os próximos passos possíveis para o seu caso.</p>
+      </div>
+      <div class="step">
+        <h3>Estratégia do caso</h3>
+        <p>Definição do melhor caminho, com prazos claros e tudo explicado.</p>
+      </div>
+      <div class="step">
+        <h3>Acompanhamento direto</h3>
+        <p>Você acompanha tudo com o advogado, do início ao fim do processo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Dúvidas frequentes</span>
+      <h2>Perguntas que todo segurado <em>faz.</em></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" type="button">Nunca contribuí para o INSS. Posso ter direito a algum benefício?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Pode. O BPC/LOAS é um benefício assistencial que não exige contribuição: vale para idosos a partir de 65 anos e para pessoas com deficiência, desde que a renda da família se enquadre nos critérios. Na primeira conversa, o advogado verifica se o seu caso se enquadra.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">O que é a prova de vida e preciso ir ao banco?<span class="plus">+</span></button>
+        <div class="faq-a"><p>A prova de vida é obrigatória, mas hoje o INSS faz a comprovação de forma automática, cruzando dados de órgãos públicos. Não é necessário ir ao banco, e a situação pode ser consultada no aplicativo Meu INSS. Se o seu benefício foi suspenso, o advogado orienta como regularizar.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">Meu benefício foi negado. E agora?<span class="plus">+</span></button>
+        <div class="faq-a"><p>A negativa não é o fim. É possível pedir revisão administrativa ou recorrer à Justiça, com análise do CNIS e dos documentos do seu caso. Cada negativa tem um motivo, e a estratégia depende dele.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">O que levar na primeira conversa?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Traga os documentos que você já tem sobre o caso e conte a história com calma. O advogado orienta o que mais for necessário depois.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="wrap contato-grid">
+    <div>
+      <span class="eyebrow">Contato</span>
+      <h2>Fale com o <em>Dr. Roberto.</em></h2>
+      <div style="margin-top:26px">
+        <div class="c-item"><b>WhatsApp</b><span><a href="https://wa.me/5569992527088" target="_blank" rel="noopener">(69) 99252-7088</a></span></div>
+        <div class="c-item"><b>Instagram</b><span>@roberto.advprev</span></div>
+        <div class="c-item"><b>Local</b><span>Porto Velho/RO</span></div>
+        <div class="c-item"><b>Atendimento</b><span>Presencial e online</span></div>
+        <div class="c-item"><b>OAB</b><span>OAB/RO 12.798</span></div>
+      </div>
+    </div>
+    <form id="waForm">
+      <h3>Envie seu caso pelo WhatsApp</h3>
+      <p>Preencha e a mensagem chega pronta no WhatsApp do advogado, com as informações organizadas.</p>
+      <label for="fNome">Seu nome</label>
+      <input id="fNome" type="text" placeholder="Como posso te chamar?" required>
+      <label for="fArea">Assunto</label>
+      <select id="fArea">
+        <option>Aposentadoria</option>
+        <option>BPC/LOAS</option>
+        <option>Revisão de benefício</option>
+        <option>Prova de vida e CNIS</option>
+        <option>Direitos trabalhistas e FGTS</option>
+        <option>Outro assunto</option>
+      </select>
+      <label for="fMsg">Conte seu caso em poucas palavras</label>
+      <textarea id="fMsg" placeholder="Ex.: meu benefício foi negado e preciso de ajuda."></textarea>
+      <button class="btn" type="submit"><svg class="wa-ic" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg><span>Enviar no WhatsApp</span></button>
+    </form>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div class="wrap">
+    <span class="eyebrow">Direito Previdenciário e Trabalhista em Porto Velho/RO</span>
+    <h2>O seu direito não pode <em>esperar.</em></h2>
+    <p>Chame no WhatsApp, conte o seu caso e descubra os próximos passos com o Dr. Roberto.</p>
+    <a class="btn gold" href="https://wa.me/5569992527088?text=Ol%C3%A1%2C%20Dr.%20Roberto%2C%20tudo%20bem%3F%20Quero%20falar%20sobre%20meu%20caso." target="_blank" rel="noopener"><svg class="wa-ic" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg><span>Falar com o Dr. Roberto</span></a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft-grid">
+      <div class="foot-brand"><img src="logo-roberto.svg" alt="Logotipo Oliveira Machado Advocacia"><br><b>Oliveira Machado Advocacia</b><br>Direito Previdenciário e Trabalhista<br>Porto Velho/RO</div>
+      <div>WhatsApp (69) 99252-7088<br>Instagram @roberto.advprev<br>OAB/RO 12.798</div>
+      <div>Atendimento presencial e online</div>
+    </div>
+    <div class="ft-bottom">© 2026 Dr. Roberto de Oliveira Machado, Porto Velho/RO. Site de demonstração.</div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5569992527088?text=Ol%C3%A1%2C%20Dr.%20Roberto%2C%20tudo%20bem%3F%20Quero%20falar%20sobre%20meu%20caso." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg></a>
+
+<script>
+document.getElementById('menuBtn').addEventListener('click', function(){
+  document.getElementById('mainNav').classList.toggle('open');
+});
+document.querySelectorAll('#mainNav a').forEach(function(a){
+  a.addEventListener('click', function(){ document.getElementById('mainNav').classList.remove('open'); });
+});
+document.getElementById('waForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var nome = document.getElementById('fNome').value.trim();
+  var area = document.getElementById('fArea').value;
+  var msg = document.getElementById('fMsg').value.trim();
+  var texto = 'Olá, Dr. Roberto, tudo bem? Meu nome é ' + nome + '. Assunto: ' + area + '.' + (msg ? ' ' + msg : '');
+  window.open('https://wa.me/5569992527088?text=' + encodeURIComponent(texto), '_blank');
+});
+document.querySelectorAll('.faq-item').forEach(function(item){
+  item.querySelector('.faq-q').addEventListener('click', function(){
+    var ans = item.querySelector('.faq-a');
+    var open = item.classList.toggle('open');
+    ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0';
+  });
+});
+</script>
+</body>
+</html>
